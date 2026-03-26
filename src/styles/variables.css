@@ -1,0 +1,38 @@
+/* ============================================================
+   variables.css — COLORES Y TIPOGRAFÍA GLOBALES
+   Cambia aquí para afectar todo el sitio de una vez
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Nunito:wght@400;600;700;800&display=swap');
+
+:root {
+  /* ── Colores principales */
+  --verde-oscuro:  #1b5e37;
+  --verde-medio:   #2e7d4f;
+  --naranja:       #e07020;
+  --naranja-hover: #c85e10;
+  --crema:         #f8f4ee;
+  --gris-suave:    #f0ede7;
+  --texto:         #222;
+
+  /* ── Tipografía */
+  --font-titulo: 'Playfair Display', Georgia, serif;
+  --font-cuerpo: 'Nunito', sans-serif;
+
+  /* ── Espaciado y radios */
+  --radio-card: 10px;
+  --sombra-card: 0 2px 12px rgba(0,0,0,.08);
+  --sombra-card-hover: 0 8px 24px rgba(0,0,0,.14);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-cuerpo);
+  color: var(--texto);
+  background: #fff;
+}
